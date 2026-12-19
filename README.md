@@ -1,17 +1,11 @@
-<!-- ============ HEADER BANNER ============ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=230&section=header&text=Ubaid%20Thaheem&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20%26%20Android%20Developer&descSize=22&descAlignY=58" width="100%" alt="header" />
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=36BCF7&center=true&vCenter=true&width=640&lines=9+Years+Building+Web+%26+Android+Apps;Laravel+%7C+Angular+%7C+C%23+%7C+Kotlin;Preserving+the+Sindhi+language+with+code;Always+learning.+Always+shipping." alt="Typing SVG" />
-</a>
+<img src="./assets/header.svg" width="100%" alt="Ubaid Thaheem, Full Stack and Android Developer" />
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=ubedthaheem&label=Profile%20views&color=0e75b6&style=flat-square" alt="profile views" />
-<img src="https://img.shields.io/github/followers/ubedthaheem?label=Followers&style=flat-square&color=36BCF7" alt="followers" />
-<img src="https://img.shields.io/badge/Based%20in-Hyderabad%2C%20Pakistan-1abc9c?style=flat-square&logo=googlemaps&logoColor=white" alt="location" />
+<img src="https://img.shields.io/badge/9%2B%20years-building%20web%20%26%20Android%20apps-36BCF7?style=for-the-badge" alt="experience" />
+<img src="https://img.shields.io/badge/Hyderabad%2C%20Pakistan-1abc9c?style=for-the-badge&logo=googlemaps&logoColor=white" alt="location" />
 
 <br/><br/>
 
@@ -31,18 +25,18 @@ object UbaidThaheem {
     val role        = "Full Stack Developer"
     val experience  = "9+ years"
     val location    = "Hyderabad, Sindh, Pakistan 🇵🇰"
-    val focus       = listOf("Web Apps", "Android Apps", "Admin Dashboards", "APIs")
+    val focus       = listOf("Web Apps", "Android Apps", "Desktop Apps", "Admin Dashboards")
     val volunteer   = "Lead Software Engineer @ SindhSalamat (since 2013)"
-    val currently   = "Learning & implementing code, one project at a time 💻"
+    val currently   = "Building Bowerly: private, offline, AI-powered file sorting 🐦"
     val passion     = "Technology that protects and promotes the Sindhi language"
 }
 ```
 
-- 🔭 I build **web applications** and **Android apps** end to end, from database design to polished UI.
-- 🌱 I love reading code, understanding how it works, and turning ideas into real applications.
+- 🔭 I build **web**, **Android** and **desktop** applications end to end, from database design to polished UI.
+- 🐦 Currently working on **[Bowerly](https://github.com/ubedthaheem/Bowerly)**, an open-source desktop app that sorts messy folders using an AI model running entirely on your own computer.
 - 📚 Volunteer **Lead Software Engineer** at [SindhSalamat](https://sindhsalamat.com), a non-profit promoting Sindhi language and literature, and librarian at [Sindhsalamat Kitab Ghar](http://books.sindhsalamat.com).
-- 🎓 Studied at the **University of Sindh**, where I also taught programming to juniors.
-- 💬 Ask me about **Laravel, Angular, PHP, C#, Kotlin, Android** and **Sindhi typography/NLP**.
+- 🔤 I design Sindhi fonts and build tools so the Sindhi language works well in modern software.
+- 💬 Ask me about **Laravel, Angular, PHP, C#, Kotlin, Tauri, React, Rust** and **Sindhi typography**.
 
 ---
 
@@ -57,26 +51,30 @@ object UbaidThaheem {
 <img src="https://img.shields.io/badge/CodeIgniter-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white" />
 <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" />
 
 **Frontend**
 
-<img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
 <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
 <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
 
-**Mobile**
+**Desktop & Mobile**
 
+<img src="https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=white" />
 <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
 <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
 
 **Database & Tools**
 
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
 <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
 <img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" />
 
@@ -85,6 +83,28 @@ object UbaidThaheem {
 ---
 
 ## 🚀 Featured Projects
+
+### 🐦 [Bowerly](https://github.com/ubedthaheem/Bowerly) &nbsp;·&nbsp; *Collect, arrange, display, just like a bowerbird.*
+
+<img src="https://img.shields.io/badge/Open%20Source-MIT-2ea44f?style=flat-square" />
+<img src="https://img.shields.io/badge/Tauri%202-24C8DB?style=flat-square&logo=tauri&logoColor=white" />
+<img src="https://img.shields.io/badge/React%2019-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" />
+<img src="https://img.shields.io/badge/Local%20AI-llama.cpp-8A2BE2?style=flat-square" />
+<img src="https://img.shields.io/badge/macOS%20%7C%20Windows-lightgrey?style=flat-square" />
+
+A free, open-source **desktop app that sorts a messy folder** (Downloads, Desktop, a phone dump) into tidy category folders, using an AI model that runs **entirely on your computer**.
+
+- 🔒 **Offline & private:** no accounts, no telemetry. Files that look like passwords or keys never reach the AI.
+- ✅ **Safe:** every sort is a dry run you review first. Nothing is overwritten, and any sort can be undone.
+- 🖼️ **Showcase:** browse the sorted result and drag files straight into other apps.
+- 🌐 **Multilingual:** English and Sindhi (right-to-left) out of the box, and a new language needs just one JSON file.
+
+[⬇️ Download](https://github.com/ubedthaheem/bowerly/releases) &nbsp;·&nbsp; [📖 Read more](https://github.com/ubedthaheem/Bowerly) &nbsp;·&nbsp; [🤝 Contribute](https://github.com/ubedthaheem/Bowerly/blob/main/CONTRIBUTING.md) &nbsp;·&nbsp; [🌍 Help translate](https://github.com/ubedthaheem/Bowerly/blob/main/TRANSLATING.md)
+
+<br/>
+
+### More Projects
 
 | Project | Description | Tech |
 |---|---|---|
@@ -110,21 +130,15 @@ object UbaidThaheem {
 
 ---
 
-## 🏆 Trophies
+## 🐍 Contribution Snake
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=ubedthaheem&theme=tokyonight&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" alt="trophies" />
-
-</div>
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ubedthaheem&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=36BCF7&line=36BCF7&point=ffffff" width="100%" alt="activity graph" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ubedthaheem/ubedthaheem/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ubedthaheem/ubedthaheem/output/github-contribution-grid-snake.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/ubedthaheem/ubedthaheem/output/github-contribution-grid-snake.svg" />
+</picture>
 
 </div>
 
@@ -134,7 +148,7 @@ object UbaidThaheem {
 
 > *"Technology is best when it preserves culture."*
 
-I've spent over a decade volunteering to bring the **Sindhi language** to the digital world, through fonts, books, apps and open data. If you're building anything for Sindhi or other low-resource languages, I'd love to collaborate.
+I've spent over a decade volunteering to bring the **Sindhi language** to the digital world, through fonts, books, apps, open data and now Bowerly's built-in Sindhi interface. If you're building anything for Sindhi or other low-resource languages, I'd love to collaborate.
 
 ---
 
@@ -146,8 +160,6 @@ I'm open to **collaborations**, **freelance work** and **meaningful open-source 
 
 📫 Reach me through my [website](https://ubaids.com) or [LinkedIn](https://www.linkedin.com/in/ubaidthaheem/)
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" width="100%" alt="footer" />
-
 </div>
+
+<img src="./assets/footer.svg" width="100%" alt="footer" />
