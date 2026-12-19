@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Ubaid Thaheem, Full Stack and Android Developer" />
+<img src="header.svg" width="100%" alt="Ubaid Thaheem, Full Stack and Android Developer" />
 
 <br/>
 
@@ -162,4 +162,4 @@ I'm open to **collaborations**, **freelance work** and **meaningful open-source 
 
 </div>
 
-<img src="./assets/footer.svg" width="100%" alt="footer" />
+<img src="footer.svg" width="100%" alt="footer" />
